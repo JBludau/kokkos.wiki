@@ -1,1 +1,4 @@
-Welcome to the kokkos wiki!
+---
+layout: forward
+target: https://kokkos.github.io/kokkos-core-wiki
+---
